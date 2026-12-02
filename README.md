@@ -7,11 +7,11 @@ I built an AI tutor that 220+ students study with, made a 142-hour simulation fi
 ### Work
 
 - **[Lumi AI](https://github.com/PhanidharAkula/Lumi_AI)** · [studywithlumi.com](https://www.studywithlumi.com/)  
-  An AI tutor that answers from a student's own notes and slides, and writes their quizzes and flashcards. 220+ students and 20,000+ AI interactions so far. I designed, built, deployed and run it on my own.  
+  An AI tutor that answers from a student's own notes and slides, and writes their practice tests and flashcards. 220+ students and 17,000+ AI interactions so far. I designed, built, deployed and run it on my own.  
   `React` `TypeScript` `PostgreSQL` `Supabase` `Vercel`
 
 - **[SimForge](https://github.com/PhanidharAkula/SimForge)** · [DOI](https://doi.org/10.5281/zenodo.21385983)  
-  Hands the same city and the same trips to three traffic simulators, then compares what comes out. One step took 142 hours; route caching and 16 supercomputer cores brought it down to 7. 668 automated tests and a container rebuilt on every release keep every run repeatable.  
+  Hands the same city and the same trips to three traffic simulators, then compares what comes out. One step took 142 hours; route caching and 16 supercomputer cores brought it down to 7. 755 automated tests and a container rebuilt on every release keep every run repeatable.  
   `Python` `Docker` `GitHub Actions` `SLURM`
 
 - **[Cityscape](https://github.com/raodj/cityscape/pulls?q=author%3APhanidharAkula)** (open-source contributor)  
@@ -20,7 +20,7 @@ I built an AI tutor that 220+ students study with, made a 142-hour simulation fi
 
 ### Papers
 
-Two first-author papers under review, at *IEEE T-ITS* (SimForge) and *Frontiers* (Cityscape).
+Two first-author papers in revision, at *IEEE T-ITS* (SimForge) and *Frontiers* (Cityscape).
 
 ### Reach me
 
